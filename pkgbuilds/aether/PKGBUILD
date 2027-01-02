@@ -1,6 +1,6 @@
 # Maintainer: Bjarne Øverli <bjarne@oever.li>
 pkgname=aether
-pkgver=4.29.9
+pkgver=5.3.0
 pkgrel=1
 pkgdesc='Desktop theming application - extract colors from wallpapers and apply cohesive themes'
 arch=('x86_64' 'aarch64')
@@ -10,9 +10,9 @@ depends=('webkit2gtk-4.1' 'gtk3')
 source=("aether-${pkgver}.tar.gz::https://github.com/omacom/aether/archive/refs/tags/v${pkgver}.tar.gz")
 source_x86_64=("aether-linux-amd64-${pkgver}::https://github.com/omacom/aether/releases/download/v${pkgver}/aether-linux-amd64")
 source_aarch64=("aether-linux-arm64-${pkgver}::https://github.com/omacom/aether/releases/download/v${pkgver}/aether-linux-arm64")
-sha256sums=('d5f39da9f2566783f7be194efca41b20627e62e79f83c3ff944dd3d0511f0c15')
-sha256sums_x86_64=('073784620a18931e8f1389e9e9e8a70dae1458eceda6fce608ae1290f77bee99')
-sha256sums_aarch64=('5041c62b0638876d3ee907703bc95b5c2a0d3b1ab3f3a5257997a452cf60ca10')
+sha256sums=('0fe8e624e8f392b846b85b7cd32658d0778c2816c25cc4d5650214efba850ae2')
+sha256sums_x86_64=('735c46b9ded14572f25e9f655f4ec78667bc302823195fb02b5bea80caaf758e')
+sha256sums_aarch64=('234f679e24a11b28670d471ff51415862e07d5a0181826bed9316d758390dc3f')
 noextract=("aether-linux-amd64-${pkgver}" "aether-linux-arm64-${pkgver}")
 
 package() {
